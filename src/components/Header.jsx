@@ -5,7 +5,6 @@ function Header(){
         <header>
             <h1 className="header">keeper</h1>
         </header>
-        
     );
 }
 export default Header;

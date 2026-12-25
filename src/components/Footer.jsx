@@ -7,7 +7,6 @@ function  Footer()
         <footer >
              <p >Copyright ⓒ {currYear}</p>
         </footer>
-           
     );
 }
 export default Footer;
