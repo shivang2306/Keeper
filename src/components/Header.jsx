@@ -1,9 +1,9 @@
 import React from "react";
-
+import HighlightIcon from "@mui/icons-material/Highlight";
 function Header(){
     return (
         <header>
-            <h1 className="header">keeper</h1>
+            <h1 className="header"><HighlightIcon /> keeper</h1>
         </header>
     );
 }

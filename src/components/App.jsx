@@ -3,6 +3,8 @@ import Header from "./Header";
 import Footer from "./Footer";
 import Note from "./Note";
 import notes from "../notes";
+import AddIcon from "@mui/icons-material/Add";
+import { Fab, Zoom } from "@mui/material";
 
 function App() {
   const [noteList, setNoteList] = useState(() => {
@@ -66,8 +68,11 @@ function App() {
           value={content}
           onChange={(event) => setContent(event.target.value)}
         />
-
-        <button type="submit">Add note</button>
+        <Zoom in={true} >
+        <Fab type="submit">
+          <AddIcon />
+        </Fab>
+        </ Zoom >
       </form>
 
       {noteList.map((noteItem) => (
